@@ -380,3 +380,55 @@
 2026-05-12 17:14:48,831 - INFO -  * Restarting with stat
 2026-05-12 17:14:49,220 - WARNING -  * Debugger is active!
 2026-05-12 17:14:49,221 - INFO -  * Debugger PIN: 574-101-226
+2026-05-12 17:49:02,468 - INFO -  * Detected change in '/app/app.py', reloading
+2026-05-12 17:49:02,627 - INFO -  * Restarting with stat
+2026-05-12 17:49:03,381 - WARNING -  * Debugger is active!
+2026-05-12 17:49:03,385 - INFO -  * Debugger PIN: 574-101-226
+2026-05-12 17:49:16,028 - INFO -  * Detected change in '/app/db.py', reloading
+2026-05-12 17:49:16,064 - INFO -  * Restarting with stat
+2026-05-12 17:49:16,468 - WARNING -  * Debugger is active!
+2026-05-12 17:49:16,469 - INFO -  * Debugger PIN: 574-101-226
+2026-05-12 18:38:08,995 - INFO -  * Detected change in '/app/routes/api.py', reloading
+2026-05-12 18:38:09,190 - INFO -  * Restarting with stat
+2026-05-12 18:38:09,919 - WARNING -  * Debugger is active!
+2026-05-12 18:38:09,923 - INFO -  * Debugger PIN: 574-101-226
+2026-05-12 18:44:26,949 - INFO - 172.19.0.1 - - [12/May/2026 18:44:26] "GET /api/locations HTTP/1.1" 200 -
+2026-05-12 18:44:27,337 - INFO - 172.19.0.1 - - [12/May/2026 18:44:27] "GET /api/locations HTTP/1.1" 200 -
+2026-05-12 18:44:27,345 - INFO - 172.19.0.1 - - [12/May/2026 18:44:27] "GET /api/locations HTTP/1.1" 200 -
+2026-05-12 18:45:41,910 - INFO - 172.19.0.1 - - [12/May/2026 18:45:41] "GET /api/locations HTTP/1.1" 200 -
+2026-05-12 18:50:03,073 - INFO -  * Detected change in '/app/routes/api.py', reloading
+2026-05-12 18:50:03,124 - INFO -  * Restarting with stat
+2026-05-12 18:50:03,527 - WARNING -  * Debugger is active!
+2026-05-12 18:50:03,529 - INFO -  * Debugger PIN: 574-101-226
+2026-05-12 18:50:45,684 - INFO -  * Detected change in '/app/routes/api.py', reloading
+2026-05-12 18:50:45,726 - INFO -  * Restarting with stat
+2026-05-12 18:50:46,119 - WARNING -  * Debugger is active!
+2026-05-12 18:50:46,120 - INFO -  * Debugger PIN: 574-101-226
+2026-05-12 19:02:37,154 - INFO - 172.19.0.1 - - [12/May/2026 19:02:37] "GET /api/locations HTTP/1.1" 200 -
+2026-05-12 19:02:37,167 - INFO - 172.19.0.1 - - [12/May/2026 19:02:37] "GET /api/locations HTTP/1.1" 200 -
+2026-05-12 19:02:37,351 - INFO - 172.19.0.1 - - [12/May/2026 19:02:37] "[35m[1mGET /api/offers HTTP/1.1[0m" 500 -
+2026-05-12 19:02:37,353 - INFO - 172.19.0.1 - - [12/May/2026 19:02:37] "[35m[1mGET /api/products HTTP/1.1[0m" 500 -
+2026-05-12 19:02:37,354 - INFO - 172.19.0.1 - - [12/May/2026 19:02:37] "[35m[1mGET /api/categories HTTP/1.1[0m" 500 -
+2026-05-12 19:02:37,389 - INFO - 172.19.0.1 - - [12/May/2026 19:02:37] "[35m[1mGET /api/offers HTTP/1.1[0m" 500 -
+2026-05-12 19:02:37,395 - INFO - 172.19.0.1 - - [12/May/2026 19:02:37] "[35m[1mGET /api/categories HTTP/1.1[0m" 500 -
+2026-05-12 19:02:37,397 - INFO - 172.19.0.1 - - [12/May/2026 19:02:37] "[35m[1mGET /api/products HTTP/1.1[0m" 500 -
+2026-05-12 19:02:37,425 - INFO - 172.19.0.1 - - [12/May/2026 19:02:37] "[35m[1mGET /api/offers HTTP/1.1[0m" 500 -
+2026-05-12 19:02:37,431 - INFO - 172.19.0.1 - - [12/May/2026 19:02:37] "[35m[1mGET /api/categories HTTP/1.1[0m" 500 -
+2026-05-12 19:02:37,437 - INFO - 172.19.0.1 - - [12/May/2026 19:02:37] "[35m[1mGET /api/products HTTP/1.1[0m" 500 -
+2026-05-12 19:02:39,742 - INFO - 172.19.0.1 - - [12/May/2026 19:02:39] "GET /api/locations HTTP/1.1" 200 -
+2026-05-12 19:02:39,753 - INFO - 172.19.0.1 - - [12/May/2026 19:02:39] "GET /api/locations HTTP/1.1" 200 -
+2026-05-12 19:02:39,786 - INFO - 172.19.0.1 - - [12/May/2026 19:02:39] "[35m[1mGET /api/products HTTP/1.1[0m" 500 -
+2026-05-12 19:02:39,787 - INFO - 172.19.0.1 - - [12/May/2026 19:02:39] "[35m[1mGET /api/offers HTTP/1.1[0m" 500 -
+2026-05-12 19:02:39,788 - INFO - 172.19.0.1 - - [12/May/2026 19:02:39] "[35m[1mGET /api/categories HTTP/1.1[0m" 500 -
+2026-05-12 19:02:39,826 - INFO - 172.19.0.1 - - [12/May/2026 19:02:39] "[35m[1mGET /api/offers HTTP/1.1[0m" 500 -
+2026-05-12 19:02:39,827 - INFO - 172.19.0.1 - - [12/May/2026 19:02:39] "[35m[1mGET /api/categories HTTP/1.1[0m" 500 -
+2026-05-12 19:02:39,830 - INFO - 172.19.0.1 - - [12/May/2026 19:02:39] "[35m[1mGET /api/products HTTP/1.1[0m" 500 -
+2026-05-12 19:02:39,860 - INFO - 172.19.0.1 - - [12/May/2026 19:02:39] "[35m[1mGET /api/offers HTTP/1.1[0m" 500 -
+2026-05-12 19:02:39,863 - INFO - 172.19.0.1 - - [12/May/2026 19:02:39] "[35m[1mGET /api/products HTTP/1.1[0m" 500 -
+2026-05-12 19:02:39,865 - INFO - 172.19.0.1 - - [12/May/2026 19:02:39] "[35m[1mGET /api/categories HTTP/1.1[0m" 500 -
+2026-05-12 19:06:35,866 - INFO - 172.19.0.1 - - [12/May/2026 19:06:35] "GET /api/locations HTTP/1.1" 200 -
+2026-05-12 19:06:35,902 - INFO - 172.19.0.1 - - [12/May/2026 19:06:35] "[35m[1mGET /api/offers HTTP/1.1[0m" 500 -
+2026-05-12 19:06:35,907 - INFO - 172.19.0.1 - - [12/May/2026 19:06:35] "[35m[1mGET /api/products HTTP/1.1[0m" 500 -
+2026-05-12 19:06:35,908 - INFO - 172.19.0.1 - - [12/May/2026 19:06:35] "[35m[1mGET /api/categories HTTP/1.1[0m" 500 -
+2026-05-12 19:07:14,084 - INFO -  * Detected change in '/app/routes/api.py', reloading
+2026-05-12 19:07:14,136 - INFO -  * Restarting with stat

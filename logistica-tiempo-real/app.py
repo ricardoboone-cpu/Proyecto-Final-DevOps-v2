@@ -3,7 +3,7 @@
 import logging
 from flask import Flask
 from flask_cors import CORS
-from routes.pedidos import routes
+from routes.api import api
 
 app = Flask(__name__)
 
@@ -16,11 +16,11 @@ logging.basicConfig(
     format="%(asctime)s - %(levelname)s - %(message)s"
 )
 
-app.register_blueprint(routes)
+app.register_blueprint(api)
 
 @app.route("/")
 def home():
-    return "Servidor funcionando"
+    return {"mensaje": "Marketplace Flask funcionando"}
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000, debug=True)

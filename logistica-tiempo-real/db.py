@@ -6,5 +6,6 @@ def get_connection():
         host=os.getenv("DB_HOST", "db"),
         user=os.getenv("DB_USER", "root"),
         password=os.getenv("DB_PASSWORD", "1234"),
-        database="logistica_privada"
+        database=os.getenv("DB_NAME", "logistica"),
+        autocommit=False
     )
